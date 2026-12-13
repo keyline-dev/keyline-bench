@@ -1,0 +1,99 @@
+ok
+
+assets check 40×40, mail 56×44, photo 1600×1000
+portrait 1080×1350
+ root frame 0,0 1080×1350
+  headline text 0,0 1080×224 78px 2L
+  band image 0,260 1080×502 cover shows 1600×744 from 0,115 of 1600×1000
+  candidates frame 0,798 1080×97
+   use1.0 frame 60,798 301×97
+    use1.0.rect0 rect 181,798 60×6
+    use1.0.cand-name text 60,814 301×42 38px
+    use1.0.cand-role text 60,866 301×29 24px
+   use1.1 frame 389,798 301×97
+    use1.1.rect0 rect 510,798 60×6
+    use1.1.cand-name text 389,814 301×42 38px
+    use1.1.cand-role text 389,866 301×29 24px
+   use1.2 frame 719,798 301×97
+    use1.2.rect0 rect 839,798 60×6
+    use1.2.cand-name text 719,814 301×42 38px
+    use1.2.cand-role text 719,866 301×29 24px
+  cta frame 0,931 1080×116
+   image1 image 280,967 56×44 contain
+   cta-text text 362,955 438×68 56px
+  steps frame 0,1083 1080×160
+   use2.0 frame 60,1083 960×40
+    use2.0.image0 image 60,1083 40×40 contain
+    use2.0.step-text text 118,1086 902×35 29px
+   use2.1 frame 60,1143 960×40
+    use2.1.image0 image 60,1143 40×40 contain
+    use2.1.step-text text 118,1146 902×35 29px
+   use2.2 frame 60,1203 960×40
+    use2.2.image0 image 60,1203 40×40 contain
+    use2.2.step-text text 118,1206 902×35 29px
+  footer text 0,1279 1080×71 21px
+ empty y 889–967 (6%)
+wide 1200×1000
+ root frame 0,0 1200×1000
+  headline text 0,0 1200×206 73px 2L
+  band image 0,236 1200×263 cover shows 1600×350 from 0,292 of 1600×1000
+  candidates frame 0,529 1200×83
+   use1.0 frame 51,529 350×83
+    use1.0.rect0 rect 201,529 51×5
+    use1.0.cand-name text 51,543 350×36 32px
+    use1.0.cand-role text 51,588 350×25 20px
+   use1.1 frame 425,529 350×83
+    use1.1.rect0 rect 575,529 51×5
+    use1.1.cand-name text 425,543 350×36 32px
+    use1.1.cand-role text 425,588 350×25 20px
+   use1.2 frame 799,529 350×83
+    use1.2.rect0 rect 948,529 51×5
+    use1.2.cand-name text 799,543 350×36 32px
+    use1.2.cand-role text 799,588 350×25 20px
+  cta frame 0,643 1200×99
+   image1 image 379,674 48×37 contain
+   cta-text text 448,663 373×58 48px
+  steps frame 0,772 1200×136
+   use2.0 frame 51,772 1098×34
+    use2.0.image0 image 51,772 34×34 contain
+    use2.0.step-text text 100,774 1049×30 25px
+   use2.1 frame 51,823 1098×34
+    use2.1.image0 image 51,823 34×34 contain
+    use2.1.step-text text 100,825 1049×30 25px
+   use2.2 frame 51,874 1098×34
+    use2.2.image0 image 51,874 34×34 contain
+    use2.2.step-text text 100,876 1049×30 25px
+  footer text 0,939 1200×61 18px
+ empty y 608–674 (7%)
+sky 300×600
+ root frame 0,0 300×600
+  headline text 0,0 300×107 27px 3L
+  band image 0,123 300×241 cover shows 1246×1000 from 177,0 of 1600×1000
+  candidates frame 0,380 300×32
+   use1.0 frame 17,380 84×32
+    use1.0.rect0 rect 50,380 17×2
+    use1.0.cand-name text 17,384 84×13 12px
+    use1.0.cand-role text 17,400 84×12 10px
+   use1.1 frame 108,380 84×32
+    use1.1.rect0 rect 142,380 17×2
+    use1.1.cand-name text 108,384 84×13 12px
+    use1.1.cand-role text 108,400 84×12 10px
+   use1.2 frame 200,380 84×32
+    use1.2.rect0 rect 233,380 17×2
+    use1.2.cand-name text 200,384 84×13 12px
+    use1.2.cand-role text 200,400 84×12 10px
+  cta frame 0,428 300×42
+   image1 image 58,441 21×17 contain
+   cta-text text 87,437 155×24 20px
+  steps frame 0,486 300×57
+   use2.0 frame 17,486 266×15
+    use2.0.image0 image 17,486 15×15 contain
+    use2.0.step-text text 37,487 246×13 11px
+   use2.1 frame 17,507 266×15
+    use2.1.image0 image 17,507 15×15 contain
+    use2.1.step-text text 37,508 246×13 11px
+   use2.2 frame 17,528 266×15
+    use2.2.image0 image 17,528 15×15 contain
+    use2.2.step-text text 37,529 246×13 11px
+  footer text 0,559 300×41 10px 2L
+ empty y 409–441 (5%)

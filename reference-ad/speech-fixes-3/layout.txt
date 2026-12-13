@@ -1,0 +1,108 @@
+ok
+
+assets check 40×40, mail 56×44, photo 1600×1000
+portrait 1080×1350
+ root frame 0,0 1080×1350
+  headerBand frame 0,0 1080×266
+   headline text 56,52 968×174 82px 2L
+  photoBand image 0,266 1080×450 cover shows 1600×667 from 0,183 of 1600×1000
+  candidates frame 0,716 1080×179
+   use1 frame 48,754 315×103
+    use1.rect0 rect 169,754 72×6
+    use1.text1 text 48,770 315×46 42px
+    use1.text2 text 48,826 315×31 26px
+   use2 frame 383,754 315×103
+    use2.rect0 rect 504,754 72×6
+    use2.text1 text 383,770 315×46 42px
+    use2.text2 text 383,826 315×31 26px
+   use3 frame 717,754 315×103
+    use3.rect0 rect 839,754 72×6
+    use3.text1 text 717,770 315×46 42px
+    use3.text2 text 717,826 315×31 26px
+  ctaBar frame 0,895 1080×133
+   image1 image 246,940 56×44 contain
+   text1 text 326,923 508×77 64px
+  steps frame 0,1028 1080×230
+   use4 frame 56,1064 968×42
+    use4.image0 image 56,1065 40×40 contain
+    use4.text1 text 116,1064 908×42 34px
+   use5 frame 56,1126 968×42
+    use5.image0 image 56,1127 40×40 contain
+    use5.text1 text 116,1126 908×42 34px
+   use6 frame 56,1188 968×42
+    use6.image0 image 56,1189 40×40 contain
+    use6.text1 text 116,1188 908×42 34px
+  spacer1 spacer 0,1258 1080×19
+  footerBand frame 0,1277 1080×73
+   text2 text 56,1299 968×29 24px
+ empty y 851–938 (6%)
+wide 1200×1000
+ root frame 0,0 1200×1000
+  headerBand frame 0,0 1200×226
+   headline text 48,44 1105×148 70px 2L
+  photoBand image 0,226 1200×242 cover shows 1600×323 from 0,372 of 1600×1000
+  candidates frame 0,468 1200×153
+   use1 frame 41,501 361×88
+    use1.rect0 rect 191,501 61×5
+    use1.text1 text 41,514 361×39 36px
+    use1.text2 text 41,562 361×27 22px
+   use2 frame 419,501 361×88
+    use2.rect0 rect 569,501 61×5
+    use2.text1 text 419,514 361×39 36px
+    use2.text2 text 419,562 361×27 22px
+   use3 frame 798,501 361×88
+    use3.rect0 rect 948,501 61×5
+    use3.text1 text 798,514 361×39 36px
+    use3.text2 text 798,562 361×27 22px
+  ctaBar frame 0,621 1200×114
+   image1 image 351,659 48×37 contain
+   text1 text 419,645 431×66 54px
+  steps frame 0,735 1200×196
+   use4 frame 48,765 1105×36
+    use4.image0 image 48,766 34×34 contain
+    use4.text1 text 99,765 1054×36 29px
+   use5 frame 48,818 1105×36
+    use5.image0 image 48,819 34×34 contain
+    use5.text1 text 99,818 1054×36 29px
+   use6 frame 48,871 1105×36
+    use6.image0 image 48,872 34×34 contain
+    use6.text1 text 99,871 1054×36 29px
+  spacer1 spacer 0,931 1200×6
+  footerBand frame 0,938 1200×62
+   text2 text 48,956 1105×25 20px
+ empty y 583–658 (7%)
+sky 300×600
+ root frame 0,0 300×600
+  headerBand frame 0,0 300×126
+   headline text 17,25 266×84 26px 3L
+  photoBand image 0,126 300×174 cover shows 1600×926 from 0,41 of 1600×1000
+  candidates frame 0,300 300×60
+   use1 frame 8,314 87×32
+    use1.rect0 rect 38,314 28×3
+    use1.text1 text 8,319 87×12 11px
+    use1.text2 text 8,334 87×12 10px
+   use2 frame 107,314 87×32
+    use2.rect0 rect 136,314 28×3
+    use2.text1 text 107,319 87×12 11px
+    use2.text2 text 107,334 87×12 10px
+   use3 frame 205,314 87×32
+    use3.rect0 rect 234,314 28×3
+    use3.text1 text 205,319 87×12 11px
+    use3.text2 text 205,334 87×12 10px
+  ctaBar frame 0,360 300×58
+   image1 image 43,379 25×20 contain
+   text1 text 81,375 176×27 22px
+  steps frame 0,418 300×101
+   use4 frame 17,434 266×17
+    use4.image0 image 17,434 17×17 contain
+    use4.text1 text 39,435 244×15 12px
+   use5 frame 17,461 266×17
+    use5.image0 image 17,461 17×17 contain
+    use5.text1 text 39,462 244×15 12px
+   use6 frame 17,488 266×17
+    use6.image0 image 17,488 17×17 contain
+    use6.text1 text 39,489 244×15 12px
+  spacer1 spacer 0,519 300×36
+  footerBand frame 0,555 300×45
+   text2 text 11,564 278×28 12px 2L
+ empty y 505–566 (10%)

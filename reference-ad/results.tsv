@@ -111,3 +111,6 @@ b64-3	fabc2c8+dirty	claude-opus-5[1m]	0.342	6	94	5	13061	2	6854	3902	14174	55413
 nofolders-1	3a17095+dirty	claude-opus-5[1m]	0.578	14	121	13	25411	4	9345	2563	24517	196083	portrait 24, wide 20, sky 12	0	14785
 nofolders-2	3a17095+dirty	claude-opus-5[1m]	0.414	9	139	8	14785	2	8585	3617	14977	95765	portrait 21, wide 18, sky 10	0	7131
 nofolders-3	3a17095+dirty	claude-opus-5[1m]	0.439	8	105	7	20363	2	8979	2919	16841	90058	portrait 22, wide 19, sky 12	0	10131
+speech-fixes-1	1236ec1+dirty	claude-opus-5	0.350	6	78	5	9712	1	6321	3361	16566	52260	portrait 26, wide 22, sky 14	0	5689
+speech-fixes-2	1236ec1+dirty	claude-opus-5	0.393	7	82	6	12213	1	6744	4085	18741	72779	portrait 21, wide 18, sky 10	0	8610
+speech-fixes-3	1236ec1+dirty	claude-opus-5	0.708	14	149	13	22616	2	12970	5759	26961	228194	portrait 24, wide 20, sky 10	0	11508
