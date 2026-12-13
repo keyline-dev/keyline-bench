@@ -1,0 +1,93 @@
+ok
+
+assets check 40×40, mail 56×44, photo 1600×1000
+portrait 1080×1350
+ root frame 0,0 1080×1350
+  headline text 0,0 1080×244 76px 2L
+  photo image 0,244 1080×560 cover shows 1600×830 from 0,85 of 1600×1000
+  candidates frame 0,804 1080×149
+   c1 frame 108,836 193×85
+    c1n text 108,836 193×48 40px
+    c1o text 152,890 106×31 26px
+   c2 frame 386,836 271×85
+    c2n text 386,836 271×48 40px
+    c2o text 454,890 134×31 26px
+   c3 frame 741,836 231×85
+    c3n text 741,836 231×48 40px
+    c3o text 789,890 134×31 26px
+  cta frame 0,953 1080×115
+   mailicon image 296,989 56×44 contain
+   ctatext text 372,979 413×63 52px
+  steps frame 0,1068 1080×211
+   stepsInner frame 231,1100 619×155
+    s1 frame 231,1100 619×41
+     k1 image 231,1101 40×40 cover shows 40×40 from 0,0 of 40×40
+     s1t text 289,1100 561×41 34px
+    s2 frame 231,1157 619×41
+     k2 image 231,1158 40×40 cover shows 40×40 from 0,0 of 40×40
+     s2t text 289,1157 280×41 34px
+    s3 frame 231,1214 619×41
+     k3 image 231,1215 40×40 cover shows 40×40 from 0,0 of 40×40
+     s3t text 289,1214 446×41 34px
+  footer text 0,1279 1080×71 22px
+ empty y 915–989 (5%)
+wide 1200×1000
+ root frame 0,0 1200×1000
+  headline text 0,0 1200×207 65px 2L
+  photo image 0,207 1200×328 cover shows 1600×437 from 0,282 of 1600×1000
+  candidates frame 0,535 1200×128
+   c1 frame 162,562 164×73
+    c1n text 162,562 164×41 34px
+    c1o text 199,608 90×27 22px
+   c2 frame 468,562 230×73
+    c2n text 468,562 230×41 34px
+    c2o text 527,608 114×27 22px
+   c3 frame 841,562 197×73
+    c3n text 841,562 197×41 34px
+    c3o text 882,608 114×27 22px
+  cta frame 0,663 1200×97
+   mailicon image 392,692 48×37 contain
+   ctatext text 457,685 351×53 44px
+  steps frame 0,760 1200×180
+   stepsInner frame 337,787 526×132
+    s1 frame 337,787 526×35
+     k1 image 337,788 34×34 cover shows 40×40 from 0,0 of 40×40
+     s1t text 386,787 477×35 29px
+    s2 frame 337,836 526×35
+     k2 image 337,836 34×34 cover shows 40×40 from 0,0 of 40×40
+     s2t text 386,836 238×35 29px
+    s3 frame 337,884 526×35
+     k3 image 337,885 34×34 cover shows 40×40 from 0,0 of 40×40
+     s3t text 386,884 379×35 29px
+  footer text 0,940 1200×60 19px
+ empty y 630–692 (6%)
+sky 300×600
+ root frame 0,0 300×600
+  headline text 0,0 300×115 28px 3L
+  photo image 0,115 300×201 cover shows 1496×1000 from 52,0 of 1600×1000
+  candidates frame 0,316 300×138
+   c1 frame 114,328 73×33
+    c1n text 114,328 73×18 15px
+    c1o text 129,348 42×13 11px
+   c2 frame 99,368 103×33
+    c2n text 99,368 103×18 15px
+    c2o text 124,388 53×13 11px
+   c3 frame 106,409 88×33
+    c3n text 106,409 88×18 15px
+    c3o text 124,429 53×13 11px
+  cta frame 0,454 300×43
+   mailicon image 63,467 21×17 contain
+   ctatext text 89,464 148×23 19px
+  steps frame 0,497 300×76
+   stepsInner frame 38,508 224×58
+    s1 frame 38,508 224×15
+     k1 image 38,509 15×15 cover shows 40×40 from 0,0 of 40×40
+     s1t text 58,508 204×15 12px
+    s2 frame 38,530 224×15
+     k2 image 38,530 15×15 cover shows 40×40 from 0,0 of 40×40
+     s2t text 58,530 102×15 12px
+    s3 frame 38,552 224×15
+     k3 image 38,552 15×15 cover shows 40×40 from 0,0 of 40×40
+     s3t text 58,552 162×15 12px
+  footer text 0,573 300×27 10px
+ empty y 439–467 (5%)
