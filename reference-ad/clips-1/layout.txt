@@ -1,0 +1,93 @@
+ok
+
+assets check 40×40, mail 56×44, photo 1600×1000
+portrait 1080×1350
+ root frame 0,0 1080×1350
+  headline text 0,0 1080×248 76px 2L
+  photo image 0,248 1080×525 cover shows 1600×778 from 0,111 of 1600×1000
+  candidates frame 0,773 1080×158
+   use1.0 frame 115,809 183×86
+    use1.0.name text 115,809 183×46 38px
+    use1.0.office text 150,861 113×34 28px
+   use1.1 frame 393,809 258×86
+    use1.1.name text 393,809 258×46 38px
+    use1.1.office text 450,861 143×34 28px
+   use1.2 frame 745,809 220×86
+    use1.2.name text 745,809 220×46 38px
+    use1.2.office text 784,861 143×34 28px
+  cta frame 0,931 1080×124
+   image1 image 276,969 62×49 cover shows 56×44 from 0,0 of 56×44
+   cta-text text 362,959 442×68 56px
+  steps frame 0,1055 1080×232
+   frame1 frame 244,1091 592×168
+    use2.0 frame 244,1091 592×44
+     use2.0.image0 image 244,1091 44×44 cover shows 40×40 from 0,0 of 40×40
+     use2.0.text1 text 308,1094 528×39 32px
+    use2.1 frame 244,1153 592×44
+     use2.1.image0 image 244,1153 44×44 cover shows 40×40 from 0,0 of 40×40
+     use2.1.text1 text 308,1156 263×39 32px
+    use2.2 frame 244,1215 592×44
+     use2.2.image0 image 244,1215 44×44 cover shows 40×40 from 0,0 of 40×40
+     use2.2.text1 text 308,1218 420×39 32px
+  footer text 0,1287 1080×63 22px
+ empty y 888–969 (6%)
+wide 1200×1000
+ root frame 0,0 1200×1000
+  headline text 0,0 1200×211 65px 2L
+  photo image 0,211 1200×299 cover shows 1600×398 from 0,301 of 1600×1000
+  candidates frame 0,509 1200×134
+   use1.0 frame 168,540 156×73
+    use1.0.name text 168,540 156×39 32px
+    use1.0.office text 198,584 96×29 24px
+   use1.1 frame 475,540 219×73
+    use1.1.name text 475,540 219×39 32px
+    use1.1.office text 524,584 121×29 24px
+   use1.2 frame 845,540 187×73
+    use1.2.name text 845,540 187×39 32px
+    use1.2.office text 878,584 121×29 24px
+  cta frame 0,644 1200×106
+   image1 image 375,676 53×42 cover shows 56×44 from 0,0 of 56×44
+   cta-text text 449,667 376×58 48px
+  steps frame 0,749 1200×197
+   frame1 frame 348,780 503×143
+    use2.0 frame 348,780 503×37
+     use2.0.image0 image 348,780 37×37 cover shows 40×40 from 0,0 of 40×40
+     use2.0.text1 text 403,782 449×33 27px
+    use2.1 frame 348,833 503×37
+     use2.1.image0 image 348,833 37×37 cover shows 40×40 from 0,0 of 40×40
+     use2.1.text1 text 403,835 224×33 27px
+    use2.2 frame 348,885 503×37
+     use2.2.image0 image 348,885 37×37 cover shows 40×40 from 0,0 of 40×40
+     use2.2.text1 text 403,887 357×33 27px
+  footer text 0,946 1200×54 19px
+ empty y 607–676 (7%)
+sky 300×600
+ root frame 0,0 300×600
+  headline text 0,0 300×112 28px 3L
+  photo image 0,112 300×310 cover shows 968×1000 from 316,0 of 1600×1000
+  candidates frame 0,421 300×49
+   use1.0 frame 24,431 60×29
+    use1.0.name text 24,431 60×15 12px
+    use1.0.office text 35,448 38×12 10px
+   use1.1 frame 102,431 84×29
+    use1.1.name text 102,431 84×15 12px
+    use1.1.office text 120,448 48×12 10px
+   use1.2 frame 204,431 72×29
+    use1.2.name text 204,431 72×15 12px
+    use1.2.office text 216,448 48×12 10px
+  cta frame 0,470 300×35
+   image1 image 76,481 17×14 cover shows 56×44 from 0,0 of 56×44
+   cta-text text 100,478 124×19 16px
+  steps frame 0,505 300×73
+   frame1 frame 39,515 222×55
+    use2.0 frame 39,515 222×15
+     use2.0.image0 image 39,516 12×12 cover shows 40×40 from 0,0 of 40×40
+     use2.0.text1 text 57,515 204×15 12px
+    use2.1 frame 39,535 222×15
+     use2.1.image0 image 39,536 12×12 cover shows 40×40 from 0,0 of 40×40
+     use2.1.text1 text 57,535 102×15 12px
+    use2.2 frame 39,555 222×15
+     use2.2.image0 image 39,556 12×12 cover shows 40×40 from 0,0 of 40×40
+     use2.2.text1 text 57,555 162×15 12px
+  footer text 0,578 300×22 10px
+ empty y 457–481 (4%)
